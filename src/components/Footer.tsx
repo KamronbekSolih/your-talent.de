@@ -14,7 +14,7 @@ export function Footer({
   return (
     <footer className="border-t border-zinc-200 bg-white">
       <div className="mx-auto flex max-w-5xl flex-col gap-2 px-6 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
-        <p>&copy; {new Date().getFullYear()} your-talent.de</p>
+        <p>&copy; {new Date().getFullYear()} &quot;Fusion Tech&quot; MCHJ</p>
         <div className="flex gap-4">
           <Link href={localeHref(locale, "/impressum")} className="hover:text-zinc-900">
             {dict.impressum}
